@@ -1,0 +1,33 @@
+{
+  "source": "https://github.com/xikhar/playbanana3/tree/main/public/samples/cellar",
+  "input": [
+    2720,
+    1530
+  ],
+  "sample_grid": [
+    680,
+    383
+  ],
+  "stride": 4,
+  "vertical_fov": 55,
+  "depth_valid_fraction": 0.9998087274125337,
+  "depth_m_p05_median_p95": [
+    1.0307252407073975,
+    1.9355809688568115,
+    8.147611618041992
+  ],
+  "normal_channel_std": [
+    72.93504752921606,
+    77.23240593997517,
+    47.01130830258132
+  ],
+  "edge_depth_ratio": 1.05,
+  "vertices": 258234,
+  "triangles": 502558,
+  "discarded_triangles": 16198,
+  "sha256": {
+    "color.jpg": "ab4bafe9da556009014ffeadd81b4d358c643fbe133bbd649ea25bc80d3eeb1d",
+    "depth.png": "2ad18215815bdf6a080374c255d7e8b23e1fc421ddff9c13a863685668dc9a26",
+    "normals.png": "5688c9b882f4b93468254008038eb9e5033a1149ea0140dd9a14cd3484d2d094"
+  }
+}
